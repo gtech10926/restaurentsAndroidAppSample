@@ -1,0 +1,7 @@
+<resources>
+    <!-- Keep in sync with config/BrandConfig.Palette (used by the system splash screen). -->
+    <color name="brand_primary">#173F35</color>
+    <color name="brand_accent">#F39A38</color>
+    <color name="brand_secondary">#FFF8ED</color>
+    <color name="background">#F7F6F1</color>
+</resources>

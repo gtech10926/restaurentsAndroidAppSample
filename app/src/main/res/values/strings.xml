@@ -1,0 +1,4 @@
+<resources>
+    <!-- Launcher label. Keep in sync with config/BrandConfig.APP_NAME -->
+    <string name="app_name">Saffron Kitchen</string>
+</resources>
